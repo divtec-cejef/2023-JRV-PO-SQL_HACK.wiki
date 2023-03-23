@@ -1,7 +1,7 @@
 # Description
 Créer un jeu sous forme d'escape game pour sensibiliser les visiteurs à la programmation SQL.
 L'escape game se déroulera dans une pièce qui représente un garage.
-Le but étant de s'échapper de ce garage avec une voiture en utilisant des requêtes SQL pour récupérer la clé de la voiture.
+Le but étant de sortir de ce garage avec la voiture qui s'y trouve. Pour ce faire, il faut trouver et récupérer la clé de la voiture en utilisant des requêtes SQL.
 Des petites bulles de message apparaîtront en tant voulu pour apporter de l'aide aux visiteurs.
 # Déroulement
 1. Le visiteur se trouve dans la pièce.
