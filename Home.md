@@ -17,4 +17,9 @@ Des petites bulles de message apparaîtront en tant voulu pour apporter de l'aid
    * Modifier le mot de passe du coffre-fort. --> UPDATE
    * Le coffre s'ouvre, récupérer la clé qui se trouve à l'intérieur. --> SELECT
 5. 4ème message : Aller ouvrir la voiture avec la clé.
+   * La vue change en une vue de dessus.
+   * Se rendre à la voiture.
+   * La vue change à la 1ère personne.
+   * Insérer la clé dans la voiture. --> Insert
+6. 5ème message : Bravo ! vous avez réussi en X temps.
 
