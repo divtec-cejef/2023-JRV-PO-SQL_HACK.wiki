@@ -17,6 +17,4 @@ Des petites bulles de message apparaîtront en tant voulu pour apporter de l'aid
    4.2 Modifier le mot de passe du coffre-fort. --> UPDATE
    4.3 Le coffre s'ouvre, récupérer la clé qui se trouve à l'intérieur. --> SELECT
 5. 4ème message : Aller ouvrir la voiture avec la clé.
-1. Le visiteur se trouve dans la pièce.
-2. hjbhgvj
 
