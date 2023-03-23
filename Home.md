@@ -6,8 +6,8 @@ Des petites bulles de message apparaîtront en tant voulu pour apporter de l'aid
 # Déroulement
 1. Le visiteur se trouve dans la pièce.
 2. 1er message : Chercher le coffre-fort derrière le poster.
-   > Chercher le coffre-fort et s'y rend.
-   > Lorsqu'il a trouvé, la vue change à la 1ère personne.
+   * Chercher le coffre-fort et s'y rend.
+   * Lorsqu'il a trouvé, la vue change à la 1ère personne.
 3. 2ème message : Le poster est trop haut, créer un objet.
    3.1 Créer un objet pour atteindre le poster. --> CREATE
    3.2 Ajouter l'objet en dessous du poster. --> INSERT
