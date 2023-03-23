@@ -9,12 +9,12 @@ Des petites bulles de message apparaîtront en tant voulu pour apporter de l'aid
    * Chercher le coffre-fort et s'y rend.
    * Lorsqu'il a trouvé, la vue change à la 1ère personne.
 3. 2ème message : Le poster est trop haut, créer un objet.
-   3.1 Créer un objet pour atteindre le poster. --> CREATE
-   3.2 Ajouter l'objet en dessous du poster. --> INSERT
-   3.3 Retirer le poster pour visualiser le coffre. --> DELETE
+   * Créer un objet pour atteindre le poster. --> CREATE
+   * Ajouter l'objet en dessous du poster. --> INSERT
+   * Retirer le poster pour visualiser le coffre. --> DELETE
 4. 3ème message : Trouver le mot de passe pour ouvrir le coffre-fort.
-   4.1 Résoudre une petite énigme qui permet de trouver le mot de passe.
-   4.2 Modifier le mot de passe du coffre-fort. --> UPDATE
-   4.3 Le coffre s'ouvre, récupérer la clé qui se trouve à l'intérieur. --> SELECT
+   * Résoudre une petite énigme qui permet de trouver le mot de passe.
+   * Modifier le mot de passe du coffre-fort. --> UPDATE
+   * Le coffre s'ouvre, récupérer la clé qui se trouve à l'intérieur. --> SELECT
 5. 4ème message : Aller ouvrir la voiture avec la clé.
 
