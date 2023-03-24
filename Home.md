@@ -11,7 +11,6 @@ Des petites bulles de message apparaîtront en tant voulu pour apporter de l'aid
    * Lorsqu'il a trouvé, la vue change à la 1ère personne.
 4. 2ème message : Le poster est trop haut, créer un objet.
    * Créer un objet pour atteindre le poster. --> CREATE
-   * Ajouter l'objet en dessous du poster. --> INSERT
    * Retirer le poster pour visualiser le coffre. --> DELETE
 5. 3ème message : Trouver le mot de passe pour ouvrir le coffre-fort.
    * Résoudre une petite énigme qui permet de trouver le mot de passe.
