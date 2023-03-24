@@ -7,7 +7,7 @@ Des petites bulles de message apparaîtront en tant voulu pour apporter de l'aid
 1. Petite introduction à la programmation SQL avec le texte qui défile comme au début des films Star Wars.
 2. L'interface change, le visiteur se trouve dans la pièce.
 3. 1er message : Chercher le coffre-fort derrière le poster.
-   * Chercher le coffre-fort et s'y rend.
+   * Chercher le coffre-fort et s'y rendre.
    * Lorsqu'il a trouvé, la vue change à la 1ère personne.
 4. 2ème message : Le poster est trop haut, créer un objet.
    * Créer un objet pour atteindre le poster. --> CREATE
