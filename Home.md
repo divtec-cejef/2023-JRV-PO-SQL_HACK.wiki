@@ -13,3 +13,5 @@ Créer un jeu où le visiteur aura le rôle d'un hacker. Il doit aider son ami q
    * 2ème requête à faire : UPDATE voiture SET propriétaire = 'nom_voleur' WHERE propriétaire like 'proprio_trouvé';
    * Une fois la requête update faite, le voleur envoie un message de validation au hacker pour lui dire que c'est bon.
 5. Le voleur récupère la voiture et part avec. 
+
+https://www.figma.com/file/SZORksf3EcdOOp5a41aD89/SQL-Hack?node-id=0%3A1&t=YCmynZo5SRfoEHFU-1
