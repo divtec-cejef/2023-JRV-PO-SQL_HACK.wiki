@@ -15,3 +15,5 @@ Créer un jeu où le visiteur aura le rôle d'un hacker. Il doit aider son ami q
 5. Le voleur récupère la voiture et part avec. 
 
 https://www.figma.com/file/SZORksf3EcdOOp5a41aD89/SQL-Hack?node-id=0%3A1&t=YCmynZo5SRfoEHFU-1
+
+# Déploiement
