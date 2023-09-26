@@ -19,5 +19,6 @@ https://www.figma.com/file/SZORksf3EcdOOp5a41aD89/SQL-Hack?node-id=0%3A1&t=YCmyn
 # Déploiement
 1. Allumer les NUC et les écrans.
 2. Cliquez sur le raccourci web qui se trouve sur le bureau pour démarrer le jeu.
-3. Reload la page à chaque fois pour recommencer le jeu si il n'est pas arrivé au bout.
-4. Où bien cliquez sur le bouton recommencer à la fin du jeu si il a réussi.
+3. Appuyez sur F11 pour mettre en pleine écran.
+4. Reload la page à chaque fois pour recommencer le jeu si il n'est pas arrivé au bout.
+5. Où bien cliquez sur le bouton recommencer à la fin du jeu si il a réussi.
