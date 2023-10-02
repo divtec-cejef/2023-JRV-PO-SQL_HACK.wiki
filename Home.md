@@ -16,7 +16,7 @@ Créer un jeu où le visiteur aura le rôle d'un hacker. Il doit aider son ami q
 
 https://www.figma.com/file/SZORksf3EcdOOp5a41aD89/SQL-Hack?node-id=0%3A1&t=YCmynZo5SRfoEHFU-1
 
-# Checklist
+# Checklist démarrage
 1. Allumer les NUC et les écrans.
 2. Cliquez sur le raccourci web qui se trouve sur le bureau pour démarrer le jeu.
 3. Vérifiez que le navigateur utilisé est Google et pas un autre.
