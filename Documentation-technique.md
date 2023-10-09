@@ -23,7 +23,10 @@
 
 # Développement
 ## Récupération du projet Github
-
+1. Clonez le projet Github en local dans Webstorm --> Git>Clone>"le nom du repository".
+2. Se placer dans l'application Vue --> "cd vue-app".
+3. Installer le package Vite --> "npm install vite".
+4. Lancer l'application en local --> "npm run dev".
 
 # Déploiement en ligne
 1. Dans Webstorm, faire une connexion à son serveur ftp en allant dans Tools>Deployment>configuration.
