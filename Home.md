@@ -1,6 +1,6 @@
-# Description
+# 1. Description
 Créer un jeu où le visiteur aura le rôle d'un hacker. Il doit aider son ami qui est voleur à voler une voiture dans un garage. Pour ce faire, le hacker a à disposition la base de données du garage. Le voleur va lui demander par message des informations que le hacker va récupérer en utilisant des requêtes SQL.
-# Déroulement du jeu
+# 2. Déroulement du jeu
 1. Le voleur demande une information.
    * Envoie moi le mot de passe de l'alarme, il me semble que c'est la date de naissance de M.Dupont (patron).
 2. Le hacker doit trouver le mot de passe et lui envoyer.
@@ -16,7 +16,7 @@ Créer un jeu où le visiteur aura le rôle d'un hacker. Il doit aider son ami q
 
 https://www.figma.com/file/SZORksf3EcdOOp5a41aD89/SQL-Hack?node-id=0%3A1&t=YCmynZo5SRfoEHFU-1
 
-# Checklist démarrage
+# 3. Checklist démarrage
 1. Allumer les NUC et les écrans.
 2. Cliquez sur le raccourci web qui se trouve sur le bureau pour démarrer le jeu.
 3. Vérifiez que le navigateur utilisé est Google et pas un autre.
@@ -24,18 +24,18 @@ https://www.figma.com/file/SZORksf3EcdOOp5a41aD89/SQL-Hack?node-id=0%3A1&t=YCmyn
 5. Reload la page à chaque fois pour recommencer le jeu si il n'est pas arrivé au bout.
 6. Où bien cliquez sur le bouton recommencer à la fin du jeu si il a réussi.
 
-# Déploiement
+# 4. Déploiement
 1. faire une connexion à son serveur ftp grâce a Tools>Deployment>configuration
 2. faire un "npm run build" de son projet dans la console
 3. Mettre le fichier index.html + assets du dist dans le bonne endroit du serveur ftp
 4. Mettre la DB et request DB et changez les lien de index.html
 5. Votre site est en ligne et fonctionne correctement
 
-# Fonctionnement du jeu
+# 5. Fonctionnement du jeu
 Voici comment fonctionne les différentes parties de notre jeu
 
-## Constructeur
+## 5.1 Constructeur
 
-## Messagerie
+## 5.2 Messagerie
 
-## Base de donnée en cache
+## 5.3 Base de donnée en cache
