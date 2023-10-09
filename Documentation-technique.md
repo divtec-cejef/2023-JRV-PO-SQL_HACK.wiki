@@ -4,10 +4,18 @@
 - 2 écrans avec câbles d'alimentation
 - 2 NUC avec câbles d'alimentation
 - 2 clavier/souris
-- 1 câble HDMI
-- 1 câble ethernet
-- 1 multiprise
+- 2 câble HDMI
+- 2 câble ethernet
+- 2 multiprise
 ## Installation
+1. Placez les tables et les chaises au bon endroit dans la salle selon les directives.
+2. Ouvrir les tables, vérifiez que chaque table contient une multiprise et un câble ethernet.
+3. Branchez les câbles d'alimentation des NUC/écrans aux multiprises.
+4. Branchez le câble ethernet au NUC.
+5. Branchez le câble HDMI de l'écran au NUC.
+6. Branchez les périphériques USB au NUC.
+7. Faire en sorte d'avoir un câble management propre.
+8. Refermez les tables en faisant attention qu'aucun câble bloque la table.
 
 
 
