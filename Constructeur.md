@@ -4,7 +4,7 @@
 
 # 1. Fonctionnement 
 Le constructeur fonctionne grâce à une succession de `v-if` et au `emits` intégrés dans les composants Vue.
-Au fur et à mesure que l'utilisateur construit sa requête, celle-ci s'affiche dans un textarea en dessus.
+Au fur et à mesure que l'utilisateur clique sur les composants, la chaine de caractère de la requête SQL s'écrit dans le 
 
 ***
 
@@ -46,5 +46,5 @@ Au fur et à mesure que l'utilisateur construit sa requête, celle-ci s'affiche 
 *** 
 
 # 7. Bouton recommencer
-
+7.1 
 
