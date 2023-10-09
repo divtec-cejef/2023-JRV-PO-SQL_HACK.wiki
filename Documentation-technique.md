@@ -1,4 +1,14 @@
-# Installation du stand
+# Mise en place du stand
+## Checklist matériel
+2 tables et 2 chaises
+2 écrans avec câbles d'alimentation
+2 NUC avec câbles d'alimentation
+2 clavier/souris
+1 câble HDMI
+1 câble ethernet
+## Installation
+
+
 
 # Développement
 ## Récupération du projet Github
