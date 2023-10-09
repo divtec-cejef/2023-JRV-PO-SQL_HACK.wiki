@@ -10,16 +10,22 @@ Au fur et à mesure que l'utilisateur construit sa requête, celle-ci s'affiche 
 ***
 
 ## 2. Boutons des 4 requêtes
-Lorsque l'on clique sur un des 4 boutons celui-ci exécute une fonction qui émet la valeur du bouton convertit en chaîne de caractère string (SELECT, UPDATE, DELETE, INSERT)
+2.1 Lorsque l'on clique sur un des 4 boutons celui-ci exécute une fonction qui émet la valeur du bouton convertit en chaîne de caractère string (SELECT, UPDATE, DELETE, INSERT)
 
+![Capture d'écran_20231009_125024](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/assets/94681785/57ce1266-e9b4-437b-8e75-7b53f318684b)
+
+2.2 Lorsque l'on clique sur un des 4 boutons la fonction `addSelectToQuery` convertit le nombre en chaine de caractère et émet la commande sélectionnée
+![Capture d'écran_20231009_125904](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/assets/94681785/e9d2e769-1319-4eda-b383-99a21ec9b0aa)
+
+[Accéder au composant vue des 4 boutons ](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/blob/Master/vue-app/src/pages/constructeur/constructeur-4-bouton.vue)
 ***
 
 ## 3. Sélection de la table
-
-
+3.1 Lorsque l'on clique sur une table, une fonction émet au composant `constructeur.vue` la table sélectionnée
+[Accéder au composant vue des 4 boutons ](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/blob/Master/vue-app/src/pages/constructeur/constructeur-table-et-propriete.vue)
 
 ## 4. Choix de la condition
 
-## 5. Choix de la propriété pour la condition
+## 5. Choix de la propriété de la table pour la condition
 
 ## 6. Saisie de la condition
