@@ -15,14 +15,6 @@ Créer un jeu où le visiteur aura le rôle d'un hacker. Il doit aider son ami q
 
 https://www.figma.com/file/SZORksf3EcdOOp5a41aD89/SQL-Hack?node-id=0%3A1&t=YCmynZo5SRfoEHFU-1
 
-# 3. Checklist démarrage du stand
-1. Allumer les NUC et les écrans.
-2. Cliquer sur le raccourci web qui se trouve sur le bureau pour démarrer le jeu.
-3. Vérifier que le navigateur utilisé est Google et pas un autre.
-4. Appuyer sur F11 pour mettre en pleine écran.
-5. Reload la page à chaque fois pour recommencer le jeu si il n'est pas arrivé au bout.
-6. Où bien cliquer sur le bouton recommencer à la fin du jeu si il a réussi.
-
 # 4. Développement
 Pour développer notre jeu nous avons utilisé l'IDE Webstorm.
 
