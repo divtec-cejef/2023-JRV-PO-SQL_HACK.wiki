@@ -4,11 +4,11 @@ Créer un jeu où le visiteur aura le rôle d'un hacker. Il doit aider son ami q
 # 2. Déroulement du jeu
 ## Niveau 1
 1. Le voleur demande de trouver le mot de passe de l'alarme à l'aide de la date de naissance du patron.
-- Le hackeur construit la requête pour trouver le mot de passe : SELECT * FROM personne WHERE nom = 'Dupont';
+   - Le hackeur construit la requête pour trouver le mot de passe : SELECT * FROM personne WHERE nom = 'Dupont';
 2. Le voleur demande de trouver le propriétaire et l'ID de la tesla noire qui se trouve dans le garage.
-- Le hackeur construit la requête pour trouver le propriétaire et l'ID : SELECT * FROM voiture WHERE marque = 'Tesla';
+   - Le hackeur construit la requête pour trouver le propriétaire et l'ID : SELECT * FROM voiture WHERE marque = 'Tesla';
 3. Le voleur demande de modifier le propriétaire de cette tesla noire à l'aide de son ID.
-- Le hackeur construit la requête pour modifier le propriétaire : UPDATE voiture SET propriétaire = 'John Doe' WHERE idVoiture = 'id_trouvé';
+   - Le hackeur construit la requête pour modifier le propriétaire : UPDATE voiture SET propriétaire = 'John Doe' WHERE idVoiture = 'id_trouvé';
 ## Niveau 2
 1. Le voleur a aussi volé une batterie lorsqu'il est parti, il faut la supprimer de la base de données.
 - Le hackeur doit faire 2 requêtes : SELECT * FROM materiel WHERE nom_materiel = 'Batterie'; | DELETE FROM materiel WHERE idMateriel = 'id_trouvé';
