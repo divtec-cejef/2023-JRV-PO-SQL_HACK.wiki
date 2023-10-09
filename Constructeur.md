@@ -10,14 +10,13 @@ Au fur et à mesure que l'utilisateur construit sa requête, celle-ci s'affiche 
 ***
 
 ## 2. Boutons des 4 requêtes
-![Capture d'écran_20231009_125024](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/assets/94681785/8edea457-6a20-41aa-b0d9-bef59da79dd6)
-
-Au clic d'un bouton on émet la valeur du bouton (SELECT, DELETE, UPDATE, INSERT) 
-![Capture d'écran_20231009_125904](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/assets/94681785/df7f1013-f70e-45c0-adfd-e3f854913a8a)
+Lorsque l'on clique sur un des 4 boutons celui-ci exécute une fonction qui émet la valeur du bouton convertit en chaîne de caractère string (SELECT, UPDATE, DELETE, INSERT)
 
 ***
 
 ## 3. Sélection de la table
+
+
 
 ## 4. Choix de la condition
 
