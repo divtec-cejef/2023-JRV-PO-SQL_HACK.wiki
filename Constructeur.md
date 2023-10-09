@@ -3,3 +3,11 @@ construit sa requête SQL
 
 ## Fonctionnement 
 Le constructeur grâce à une succession de v-if intégrer dans les composants Vue.js
+
+## Boutons des 4 requêtes
+## Sélection de la table
+## Choix de la condition
+## Choix de la propriété pour la condition
+## Saisie de la condition
+
+## 
