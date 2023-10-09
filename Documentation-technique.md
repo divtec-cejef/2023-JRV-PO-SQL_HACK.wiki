@@ -2,7 +2,7 @@
 ## Checklist matériel
 - 2 tables et 2 chaise
 - 2 écrans avec câbles d'alimentation
-- 2 NUC avec câbles d'alimentation
+- 2 NUC avec câbles d'alimentation, installé avec W11 et Google Chrome.
 - 2 clavier/souris
 - 2 câble HDMI
 - 2 câble ethernet
@@ -16,6 +16,8 @@
 6. Branchez les périphériques USB au NUC.
 7. Faire en sorte d'avoir un câble management propre.
 8. Refermez les tables en faisant attention qu'aucun câble bloque la table.
+9. Vérifiez que les NUC et les écrans s'allument et que vous êtes connecté à internet.
+10. Créez un raccourci web avec Google chrome comme navigateur, lien du site : sqlhack.divtec.me
 
 
 
