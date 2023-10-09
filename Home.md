@@ -11,7 +11,7 @@ Créer un jeu où le visiteur aura le rôle d'un hacker. Il doit aider son ami q
    - Le hackeur construit la requête pour modifier le propriétaire : UPDATE voiture SET propriétaire = 'John Doe' WHERE idVoiture = 'id_trouvé';
 ## Niveau 2
 1. Le voleur a aussi volé une batterie lorsqu'il est parti, il faut la supprimer de la base de données.
-- Le hackeur doit faire 2 requêtes : SELECT * FROM materiel WHERE nom_materiel = 'Batterie'; | DELETE FROM materiel WHERE idMateriel = 'id_trouvé';
+   - Le hackeur doit faire 2 requêtes : SELECT * FROM materiel WHERE nom_materiel = 'Batterie'; | DELETE FROM materiel WHERE idMateriel = 'id_trouvé';
 
 https://www.figma.com/file/SZORksf3EcdOOp5a41aD89/SQL-Hack?node-id=0%3A1&t=YCmynZo5SRfoEHFU-1
 
