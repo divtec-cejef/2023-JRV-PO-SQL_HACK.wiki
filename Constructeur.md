@@ -6,14 +6,7 @@ Le constructeur fonctionne grâce à une succession de `v-if` et au `emits` int�
 Au fur et à mesure que l'utilisateur construit sa requête, celle-ci s'affiche dans un textarea en dessus.
 
 ## Boutons des 4 requêtes
-* <template>
-*   <div class="page1">
-*       <button @click="addSelectToQuery(1)" class="btn1">Sélectionner</button>
-*       <button @click="addSelectToQuery(2)" class="btn2">Modifier</button>
-*       <button @click="addSelectToQuery(3)" class="btn3">Ajouter</button>
-*       <button @click="addSelectToQuery(4)" class="btn4">Supprimer</button>
-*   </div>
-* </template>
+asdasdadaa
 
 ## Sélection de la table
 ## Choix de la condition
