@@ -18,6 +18,13 @@
 8. Refermer les tables en faisant attention qu'aucun câble bloque la table.
 9. Vérifier que les NUC et les écrans s'allument et que vous êtes connecté à internet.
 10. Créer un raccourci web sur le bureau avec Google chrome comme navigateur, lien du site : sqlhack.divtec.me
+## Checklist démarrage du stand
+1. Allumer les NUC et les écrans.
+2. Cliquer sur le raccourci web qui se trouve sur le bureau pour démarrer le jeu.
+3. Vérifier que le navigateur utilisé est Google et pas un autre.
+4. Appuyer sur F11 pour mettre en pleine écran.
+5. Reload la page à chaque fois pour recommencer le jeu si il n'est pas arrivé au bout.
+6. Où bien cliquer sur le bouton recommencer à la fin du jeu si il a réussi.
 
 
 
