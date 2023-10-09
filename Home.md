@@ -2,18 +2,16 @@
 Créer un jeu où le visiteur aura le rôle d'un hacker. Il doit aider son ami qui est voleur à voler une voiture dans un garage. Pour ce faire, le hacker a à disposition la base de données du garage. Le voleur va lui demander par message des informations que le hacker va récupérer en utilisant des requêtes SQL.
 
 # 2. Déroulement du jeu
-1. Le voleur demande une information.
-   * Envoie moi le mot de passe de l'alarme, il me semble que c'est la date de naissance de M.Dupont (patron).
-2. Le hacker doit trouver le mot de passe et lui envoyer.
-   * Requête à faire : SELECT date_naissance FROM tb_employer WHERE nom like 'Dupont';
-   * Le hacker récupère la bonne date de naissance et l'envoie par message au voleur.
-3. Le voleur entre dans le garage et désactive l'alarme. Il demande maintenant de changer le propriétaire de la tesla d'un client.
-   * Modifie le propriétaire de la tesla noire et met la à mon nom.
-4. Le hacker modifie le propriétaire
-   * Requête à faire : SELECT propriétaire FROM tb_voiture WHERE marque like 'tesla';
-   * 2ème requête à faire : UPDATE voiture SET propriétaire = 'nom_voleur' WHERE propriétaire like 'proprio_trouvé';
-   * Une fois la requête update faite, le voleur envoie un message de validation au hacker pour lui dire que c'est bon.
-5. Le voleur récupère la voiture et part avec. 
+## Niveau 1
+1. Le voleur demande de trouver le mot de passe de l'alarme à l'aide de la date de naissance du patron.
+- Le hackeur construit la requête pour trouver le mot de passe : SELECT * FROM personne WHERE nom = 'Dupont';
+2. Le voleur demande de trouver le propriétaire et l'ID de la tesla noire qui se trouve dans le garage.
+- Le hackeur construit la requête pour trouver le propriétaire et l'ID : SELECT * FROM voiture WHERE marque = 'Tesla';
+3. Le voleur demande de modifier le propriétaire de cette tesla noire à l'aide de son ID.
+- Le hackeur construit la requête pour modifier le propriétaire : UPDATE voiture SET propriétaire = 'John Doe' WHERE idVoiture = 'id_trouvé';
+## Niveau 2
+1. Le voleur a aussi volé une batterie lorsqu'il est parti, il faut la supprimer de la base de données.
+- Le hackeur doit faire 2 requêtes : SELECT * FROM materiel WHERE nom_materiel = 'Batterie'; | DELETE FROM materiel WHERE idMateriel = 'id_trouvé';
 
 https://www.figma.com/file/SZORksf3EcdOOp5a41aD89/SQL-Hack?node-id=0%3A1&t=YCmynZo5SRfoEHFU-1
 
