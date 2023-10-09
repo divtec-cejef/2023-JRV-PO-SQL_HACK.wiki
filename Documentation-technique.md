@@ -6,6 +6,7 @@
 - 2 clavier/souris
 - 1 câble HDMI
 - 1 câble ethernet
+- 1 multiprise
 ## Installation
 
 
