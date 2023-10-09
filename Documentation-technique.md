@@ -8,22 +8,22 @@
 - 2 câbles ethernet
 - 2 multiprises
 ## Installation
-1. Placez les tables et les chaises au bon endroit dans la salle selon les directives.
-2. Ouvrir les tables, vérifiez que chaque table contient une multiprise et un câble ethernet.
-3. Branchez les câbles d'alimentation des NUC/écrans aux multiprises.
-4. Branchez le câble ethernet au NUC.
-5. Branchez le câble HDMI de l'écran au NUC.
-6. Branchez les périphériques USB au NUC.
+1. Placer les tables et les chaises au bon endroit dans la salle selon les directives.
+2. Ouvrir les tables, vérifier que chaque table contient une multiprise et un câble ethernet.
+3. Brancher les câbles d'alimentation des NUC/écrans aux multiprises.
+4. Brancher le câble ethernet au NUC.
+5. Brancher le câble HDMI de l'écran au NUC.
+6. Brancher les périphériques USB au NUC.
 7. Faire en sorte d'avoir un câble management propre.
-8. Refermez les tables en faisant attention qu'aucun câble bloque la table.
-9. Vérifiez que les NUC et les écrans s'allument et que vous êtes connecté à internet.
-10. Créez un raccourci web sur le bureau avec Google chrome comme navigateur, lien du site : sqlhack.divtec.me
+8. Refermer les tables en faisant attention qu'aucun câble bloque la table.
+9. Vérifier que les NUC et les écrans s'allument et que vous êtes connecté à internet.
+10. Créer un raccourci web sur le bureau avec Google chrome comme navigateur, lien du site : sqlhack.divtec.me
 
 
 
 # Développement
 ## Récupération du projet Github
-1. Clonez le projet Github en local dans Webstorm --> Git>Clone>"le nom du repository".
+1. Cloner le projet Github en local dans Webstorm --> Git>Clone>"le nom du repository".
 2. Se placer dans l'application Vue --> "cd vue-app".
 3. Installer le package Vite --> "npm install vite".
 4. Lancer l'application en local --> "npm run dev".
