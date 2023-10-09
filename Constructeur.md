@@ -21,18 +21,27 @@ Au fur et à mesure que l'utilisateur construit sa requête, celle-ci s'affiche 
 ***
 
 # 3. Sélection de la table
-3.1 Lorsque l'on clique sur une table, une fonction émet au composant `constructeur.vue` la table sélectionnée
-[Accéder au composant vue des 4 boutons ](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/blob/Master/vue-app/src/pages/constructeur/constructeur-table-et-propriete.vue)
+3.1 Lorsque l'on clique sur une table, une fonction émet la table sélectionnée au composant `constructeur.vue` <br>
+[Accéder au composant vue de la sélection des tables](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/blob/Master/vue-app/src/pages/constructeur/constructeur-table-et-propriete.vue)
+
+***
 
 # 4. Choix de la condition
-4.1 L'utilisateur à la choix de continuer sans ajouter de filtre ou alors d'ajouter un filtre (WHERE) 4.2 Lorsque l'on clique sur le bouton `Ajouter un filtre + `, une fonction émet la valeur `true` au `constructeur.vue` ce qui veut dire que la condition a été choisie.
-4.3 La chaîne de caractère ` WHERE ` s'écrit alors dans le textarea
-asdasd
-sad
-sad
-sa
-dsa
-sada
+4.1 L'utilisateur à la choix de continuer sans ajouter de filtre ou alors d'ajouter un filtre (WHERE) <br>
+4.2 Lorsque l'on clique sur le bouton `Ajouter un filtre + `, une fonction émet la valeur `true` au `constructeur.vue` ce qui veut dire que dans la requête il y aura une condition <br>
+4.3 La chaîne de caractère ` WHERE ` s'écrit alors dans le textarea <br>
+[Accéder au composant vue pour le filtre](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/blob/Master/vue-app/src/pages/constructeur/constructeur-condition.vue)
+
+***
+
 # 5. Choix de la propriété de la table pour la condition
+5.1 Arrivé à cette étape on doit choisir la propriété de la table qui servira de condition à la requête <br>
+5.2 Lorsque l'on clique sur une propriété, la chaîne de caractère de cette propriété est émise au `constructeur.vue`, celle-ci est écrit dans le textarea du constructeur et on passe à la saisie de la condition <br>
+
+
+***
 
 # 6. Saisie de la condition
+![Capture d'écran_20231009_140046](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/assets/94681785/affea125-2e37-4a50-9b6d-5e6b2401f521)
+
+6.1 Lorsque l'on valide la saisie dans l'input, une fonction test si la saisie est bien valide et ne fera pas planter la base de données en cache
