@@ -1,5 +1,3 @@
-Documentation technique
-
 # Installation du stand
 
 # Développement
