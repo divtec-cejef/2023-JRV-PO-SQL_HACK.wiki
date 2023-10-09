@@ -30,3 +30,12 @@ https://www.figma.com/file/SZORksf3EcdOOp5a41aD89/SQL-Hack?node-id=0%3A1&t=YCmyn
 3. Mettre le fichier index.html + assets du dist dans le bonne endroit du serveur ftp
 4. Mettre la DB et request DB et changez les lien de index.html
 5. Votre site est en ligne et fonctionne correctement
+
+# Fonctionnement du jeu
+Voici comment fonctionne les différentes parties de notre jeu
+
+## Constructeur
+
+## Messagerie
+
+## Base de donnée en cache
