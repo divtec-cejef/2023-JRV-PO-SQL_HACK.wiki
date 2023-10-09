@@ -1,6 +1,8 @@
 # Mise en place du stand
 ## Checklist matériel
-2 tables et 2 chaises
+2 tables et 2 chaise
+***
+`
 2 écrans avec câbles d'alimentation
 2 NUC avec câbles d'alimentation
 2 clavier/souris
