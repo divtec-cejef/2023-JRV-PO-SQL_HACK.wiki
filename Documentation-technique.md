@@ -1,5 +1,5 @@
-# Mise en place du stand
-## Checklist matériel
+# 1 Mise en place du stand
+## 1.1 Checklist matériel
 - 2 tables et 2 chaises
 - 2 écrans avec câbles d'alimentation
 - 2 NUC avec câbles d'alimentation, installés avec W11 et Google Chrome.
@@ -7,7 +7,7 @@
 - 2 câbles HDMI
 - 2 câbles ethernet
 - 2 multiprises
-## Installation
+## 1.2 Installation
 1. Placer les tables et les chaises au bon endroit dans la salle selon les directives.
 2. Ouvrir les tables, vérifier que chaque table contient une multiprise et un câble ethernet.
 3. Brancher les câbles d'alimentation des NUC/écrans aux multiprises.
@@ -18,7 +18,7 @@
 8. Refermer les tables en faisant attention qu'aucun câble bloque la table.
 9. Vérifier que les NUC et les écrans s'allument et que vous êtes connecté à internet.
 10. Créer un raccourci web sur le bureau avec Google chrome comme navigateur, lien du site : sqlhack.divtec.me
-## Checklist démarrage du stand
+## 1.3 Checklist démarrage du stand
 1. Allumer les NUC et les écrans.
 2. Cliquer sur le raccourci web qui se trouve sur le bureau pour démarrer le jeu.
 3. Vérifier que le navigateur utilisé est Google et pas un autre.
@@ -26,16 +26,14 @@
 5. Reload la page à chaque fois pour recommencer le jeu si il n'est pas arrivé au bout.
 6. Où bien cliquer sur le bouton recommencer à la fin du jeu si il a réussi.
 
-
-
-# Développement
-## Récupération du projet Github
+# 2 Développement
+## 2.1 Récupération du projet Github
 1. Cloner le projet Github en local dans Webstorm --> Git>Clone>"le nom du repository".
 2. Se placer dans l'application Vue --> "cd vue-app".
 3. Installer le package Vite --> "npm install vite".
 4. Lancer l'application en local --> "npm run dev".
 
-# Déploiement en ligne
+# 3 Déploiement en ligne
 1. Dans Webstorm, faire une connexion à son serveur ftp en allant dans Tools>Deployment>configuration.
    - Manager : https://manager.infomaniak.com/ftp
    - Serveur : 9e253.ftp.infomaniak.com
