@@ -1,1 +1,4 @@
-uz8zz8
+La messagerie permet à l'utilisateur d'interagir avec le voleur virtuelle (John Doe) et de lui envoyer des messages.
+Il faut envoyer les bons messages pour passer à l'étape suivante.
+
+ 
