@@ -1,12 +1,12 @@
 # Mise en place du stand
 ## Checklist matériel
-- 2 tables et 2 chaise
+- 2 tables et 2 chaises
 - 2 écrans avec câbles d'alimentation
-- 2 NUC avec câbles d'alimentation, installé avec W11 et Google Chrome.
+- 2 NUC avec câbles d'alimentation, installés avec W11 et Google Chrome.
 - 2 clavier/souris
-- 2 câble HDMI
-- 2 câble ethernet
-- 2 multiprise
+- 2 câbles HDMI
+- 2 câbles ethernet
+- 2 multiprises
 ## Installation
 1. Placez les tables et les chaises au bon endroit dans la salle selon les directives.
 2. Ouvrir les tables, vérifiez que chaque table contient une multiprise et un câble ethernet.
