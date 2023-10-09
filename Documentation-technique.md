@@ -17,7 +17,7 @@
 7. Faire en sorte d'avoir un câble management propre.
 8. Refermez les tables en faisant attention qu'aucun câble bloque la table.
 9. Vérifiez que les NUC et les écrans s'allument et que vous êtes connecté à internet.
-10. Créez un raccourci web avec Google chrome comme navigateur, lien du site : sqlhack.divtec.me
+10. Créez un raccourci web sur le bureau avec Google chrome comme navigateur, lien du site : sqlhack.divtec.me
 
 
 
