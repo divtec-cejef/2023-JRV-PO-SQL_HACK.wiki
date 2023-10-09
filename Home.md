@@ -1,5 +1,6 @@
 # 1. Description
 Créer un jeu où le visiteur aura le rôle d'un hacker. Il doit aider son ami qui est voleur à voler une voiture dans un garage. Pour ce faire, le hacker a à disposition la base de données du garage. Le voleur va lui demander par message des informations que le hacker va récupérer en utilisant des requêtes SQL.
+
 # 2. Déroulement du jeu
 1. Le voleur demande une information.
    * Envoie moi le mot de passe de l'alarme, il me semble que c'est la date de naissance de M.Dupont (patron).
@@ -24,19 +25,12 @@ https://www.figma.com/file/SZORksf3EcdOOp5a41aD89/SQL-Hack?node-id=0%3A1&t=YCmyn
 5. Reload la page à chaque fois pour recommencer le jeu si il n'est pas arrivé au bout.
 6. Où bien cliquez sur le bouton recommencer à la fin du jeu si il a réussi.
 
-# 4. Déploiement en ligne
-1. Faire une connexion à son serveur ftp en allant dans Tools>Deployment>configuration dans Webstorm.
-2. Faire un "npm run build" de son projet dans la console.
-3. Mettre le fichier index.html + assets du dossier dist dans le bonne endroit du serveur ftp.
-4. Mettre les fichiers DB et requestDB dans le serveur ftp et ajustez les lien de index.html.
-5. Votre site est en ligne et fonctionne correctement.
-
-# 5. Développement
+# 4. Développement
 Pour développer notre jeu nous avons utilisé l'IDE Webstorm.
 
-## 5.1 Constructeur
+## 4.1 Constructeur
 
 
-## 5.2 Messagerie
+## 4.2 Messagerie
 
-## 5.3 Base de donnée en cache
+## 4.3 Base de donnée en cache
