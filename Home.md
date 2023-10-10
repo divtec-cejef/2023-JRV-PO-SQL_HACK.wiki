@@ -14,13 +14,3 @@ Créer un jeu où le visiteur aura le rôle d'un hacker. Il doit aider son ami q
    - Le hackeur doit faire 2 requêtes : SELECT * FROM materiel WHERE nom_materiel = 'Batterie'; | DELETE FROM materiel WHERE idMateriel = 'id_trouvé';
 
 https://www.figma.com/file/SZORksf3EcdOOp5a41aD89/SQL-Hack?node-id=0%3A1&t=YCmynZo5SRfoEHFU-1
-
-# 4. Développement
-Pour développer notre jeu nous avons utilisé l'IDE Webstorm.
-
-## 4.1 Constructeur
-
-
-## 4.2 Messagerie
-
-## 4.3 Base de donnée en cache
