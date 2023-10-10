@@ -38,6 +38,7 @@ Chaque message contient un ID qui servira à changer de texte lorsque l'on passe
 1. En cas d'erreur on fait défiler un message vers le bas qui dit que l'utilisateur s'est trompé
 1. S'il envoie le bon message alors on fait défiler un message qui dit que c'est juste et on passe à l'étape suivante 
 
+***
 
 # Code
 
