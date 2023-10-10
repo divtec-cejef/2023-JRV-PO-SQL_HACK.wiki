@@ -5,6 +5,7 @@
 # 1. Fonctionnement 
 Le constructeur fonctionne grâce à une succession de `v-if` et au `emits` intégrés dans les composants Vue.
 Au fur et à mesure que l'utilisateur clique sur les composants, la chaine de caractère de la requête SQL s'écrit dans le textarea situé en bas du constructeur
+[Accéder au composant vue du constructeur ](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/blob/Master/vue-app/src/pages/constructeur/constructeur-4-bouton.vue)
 
 ***
 
