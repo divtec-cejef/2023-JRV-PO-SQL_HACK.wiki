@@ -39,6 +39,6 @@
    - User : 9e253_sqlhack
    - Mdp : ugP3iI7Vxvzh7oBJ
 2. Faire un "npm run build" dans la console de son projet.
-3. Mettre le fichier index.html + assets du dossier dist dans le bonne endroit du serveur ftp.
+3. Mettre le fichier index.html + assets du dossier dist dans le bon endroit du serveur ftp.
 4. Mettre les fichiers DB et requestDB dans le serveur ftp.
 5. Dans index.html, modifié les liens des fichiers de la DB, exemple 'src/DB/DataBase.js' --> 'DB/DataBase.js'.
