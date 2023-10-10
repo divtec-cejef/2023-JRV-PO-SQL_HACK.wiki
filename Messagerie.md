@@ -3,7 +3,7 @@ Il faut envoyer les bons messages pour passer à l'étape suivante.
 
 # Fonctionnement
 
-La fonction `VerifEtapeEnCours()` est une fonction qui vérifie s'il on envoie le bon message au bon moment.
+La fonction `VerifEtapeEnCours()` est une fonction qui vérifie s'il on envoie le bon message au bon moment dès qu'il insert un message. (enter ou bouton envoyer)
 
 ## Message 
 Les messages sont stockés dans un tableau sous la forme suivante : 
