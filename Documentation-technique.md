@@ -26,7 +26,7 @@
 5. Reload la page à chaque fois pour recommencer le jeu si il n'est pas arrivé au bout.
 6. Où bien cliquer sur le bouton recommencer à la fin du jeu si il a réussi.
 
-# 2 Mise en place environnement de développement
+# 2 Mise en place de l'environnement de développement
 1. Cloner le projet Github en local dans Webstorm --> Git>Clone>"le nom du repository".
 2. Se placer dans l'application Vue --> "cd vue-app".
 3. Installer le package Vite --> "npm install vite".
