@@ -39,7 +39,7 @@ Chaque message contient un ID qui servira à changer de texte lorsque l'on passe
 1. S'il envoie le bon message alors on fait défiler un message qui dit que c'est juste et on passe à l'étape suivante 
 
 
-# Code de la messagerie
+# Code
 
 La fonction `VerifEtapeEnCours()` est une fonction qui vérifie s'il on envoie le bon message au bon moment dès qu'il insert un message.
 
