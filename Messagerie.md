@@ -142,4 +142,6 @@ function VerifEtapeEnCours(newMessageText) {
 }
 ```
 
+[Accéder au composant vue de la messagerie](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/blob/Master/vue-app/src/chatBox/ComponentsMessagerie.vue)
+
  
