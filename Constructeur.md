@@ -64,6 +64,8 @@ Le composant fonctionne grâce à environ 2 variables : `commande_selectionnee` 
 7.3 Le tableau qui contient la requête pour le bouton retour s'efface également <br>
 [Accéder au code du bouton recommencer ](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/blob/Master/vue-app/src/pages/constructeur/constructeur.vue)
 
+***
+
 # 8. Bouton retour
 
 Le bouton retour permet de retourner au constructeur actuel précédent et de changer le contenu du textarea avec l'ancienne chaine de caractère de la requête.
