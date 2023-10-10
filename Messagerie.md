@@ -1,10 +1,10 @@
 La messagerie permet à l'utilisateur d'interagir avec le voleur virtuel (John Doe) et de lui envoyer des messages.
 Il faut envoyer les bons messages pour passer à l'étape suivante.
 
-# Fonctionnement
+# 1. Fonctionnement
 Quand l'utilisateur envoie un message, une fonction test si le message est correct et s'il peut passer à l'étape suivante  mais ce message dépend de l'ID spécifié. 
 
-## Message 
+# 2. Message 
 Les messages sont stockés dans un tableau sous la forme suivante : 
 ``` JavaScript
 const messagesVoleur = ref([
@@ -40,7 +40,7 @@ Chaque message contient un ID qui servira à changer de texte lorsque l'on passe
 
 ***
 
-# Code
+# 3. Code
 
 La fonction `VerifEtapeEnCours()` est une fonction qui vérifie s'il on envoie le bon message au bon moment dès qu'il insert un message.
 
