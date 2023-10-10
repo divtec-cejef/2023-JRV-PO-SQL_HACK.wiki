@@ -2,8 +2,7 @@ La messagerie permet à l'utilisateur d'interagir avec le voleur virtuel (John D
 Il faut envoyer les bons messages pour passer à l'étape suivante.
 
 # Fonctionnement
-
-La fonction `VerifEtapeEnCours()` est une fonction qui vérifie s'il on envoie le bon message au bon moment dès qu'il insert un message. (enter ou bouton envoyer)
+Quand l'utilisateur envoie un message, une fonction test si le message est correct et s'il peut passer à l'étape suivante  mais ce message dépend de l'ID spécifié. 
 
 ## Message 
 Les messages sont stockés dans un tableau sous la forme suivante : 
@@ -18,6 +17,9 @@ Chaque message contient un ID qui servira à changer de texte lorsque l'on passe
 
 
 # Code de la messagerie
+
+La fonction `VerifEtapeEnCours()` est une fonction qui vérifie s'il on envoie le bon message au bon moment dès qu'il insert un message. (enter ou bouton envoyer)
+
 ``` JavaScript
 /**
  * Verifie l'étape en cours et repond en fonction de l'étape
