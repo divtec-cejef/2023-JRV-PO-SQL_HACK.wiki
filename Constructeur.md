@@ -66,6 +66,8 @@ Le composant fonctionne grâce à environ 2 variables : `commande_selectionnee` 
 
 # 8. Bouton retour
 
-Le bouton retour permet de retourner au constructeurActuel précédent et de changer le contenu du textarea avec l'ancienne chaine de caractère de la requête.
+Le bouton retour permet de retourner au constructeur actuel précédent et de changer le contenu du textarea avec l'ancienne chaine de caractère de la requête.
 
-7.1 
+7.1 Dès que l'on incrémente la variable `constructeurActuel` on ajoute le contenu de la requête dans un tableau
+
+7.2 Quand on clique sur le bouton retour, le textarea prend le contenu du tableau avec la requête précédente et décrémente la variable `constructeurActuel`
