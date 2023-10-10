@@ -6,7 +6,30 @@ Quand l'utilisateur envoie un message, une fonction test si le message est corre
 
 ## Message 
 Les messages sont stockés dans un tableau sous la forme suivante : 
-![Capture d'écran_20231010_081631](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/assets/94681785/e51ac660-084f-48b0-8f4b-bbd046c016ed)
+``` JavaScript
+const messagesVoleur = ref([
+  { text: "Parfait, c'est bien le bon mot de passe.", id: 3, isSent: false },
+  { text: "Sérieux, qu'est-ce que tu as fait ? Tu veux vraiment que je finisse par me faire arrêter ? Donne-moi le bon code maintenant, sinon je vais me faire arrêter par la police.", id: 4, isSent: false },
+  { text: "Pour commencer, Sélectionne le propriétaire de la tesla de couleur noire", id: 5, isSent: false },
+  { text: "Donne-moi le propriétaire.", id: 6, isSent: false },
+  { text: "Parfait, c'est bien la bonne personne.", id: 7, isSent: false },
+  { text: "Absolument pas, je le connais.", id: 8, isSent: false },
+  { text: "Donne-moi son ID", id: 9, isSent: false },
+  { text: "Excellent, c'est le bon", id: 10, isSent: false },
+  { text: "Tu as besoin de lunettes, mon pauvre ami. Allez donne moi le bon.", id: 11, isSent: false },
+  { text: "Maintenant tu dois modifier le propriétaire de cette voiture", id: 12, isSent: false },
+  { text: 'Mets-la au nom de "John Doe"', id: 13, isSent: false },
+  { text: 'Et envoie "OK" quand tu as modifié le propriétaire', id: 14, isSent: false },
+  { text: "Excellent, tu as bien réussi. Maintenant je peux m'en aller avec.", id: 15, isSent: false },
+  { text: "Si j'essaie de partir avec ça va mal finir. Alors, ne joue pas au malin et change de propriétaire.", id: 16, isSent: false },
+  { text: "En partant, j'ai voler une batterie.", id: 17, isSent: false },
+  { text: "Alors, débrouille toi pour supprimer la batterie de la base de données", id: 18, isSent: false },
+  { text: 'Et envoie "OK" quand tu as supprimé la batterie', id: 19, isSent: false },
+  { text: "T'es le meilleur hackeur de tout mon répertoire Whatsapp !", id: 20, isSent: false },
+  { text: "T'es le plus nul hackeur de tout mon répertoire Whatsapp !", id: 21, isSent: false },
+]);
+```
+
 
 Chaque message contient un ID qui servira à changer de texte lorsque l'on passe à une prochaine étape.
 
@@ -18,7 +41,7 @@ Chaque message contient un ID qui servira à changer de texte lorsque l'on passe
 
 # Code de la messagerie
 
-La fonction `VerifEtapeEnCours()` est une fonction qui vérifie s'il on envoie le bon message au bon moment dès qu'il insert un message. (enter ou bouton envoyer)
+La fonction `VerifEtapeEnCours()` est une fonction qui vérifie s'il on envoie le bon message au bon moment dès qu'il insert un message.
 
 ``` JavaScript
 /**
