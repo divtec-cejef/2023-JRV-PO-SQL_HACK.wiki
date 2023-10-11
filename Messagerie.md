@@ -43,7 +43,7 @@ Chaque message contient un ID qui servira à changer de texte lorsque l'on passe
 
 # 3. Code
 
-La fonction `VerifEtapeEnCours()` est une fonction qui vérifie s'il on envoie le bon message au bon moment dès qu'il insert un message.
+3.1 La fonction `VerifEtapeEnCours()` est une fonction qui vérifie s'il on envoie le bon message au bon moment dès qu'il insert un message.
 
 ``` JavaScript
 /**
@@ -169,6 +169,27 @@ function VerifEtapeEnCours(newMessageText) {
 }
 ```
 
+3.2 La fonction `sendMessage()` permet d'envoyer d'insérer le message saisie dans la zone de message du téléphone
+``` JavaScript
+/**
+ * Envoie le message et l'ajoute dans l'écran de message
+ * @param newMessageText Text du message que l'utilisateur à écrits
+ */
+function sendMessage(newMessageText) {
+  const newMessage = {
+    text: newMessageText,
+    id: messages.value.length + 1,
+    isSent: true,
+
+  };
+
+  messages.value.push(newMessage);
+  setTimeout(() => {
+    scrollToBottom();
+  }, 10);
+  VerifEtapeEnCours(newMessageText);
+}
+```
 [Accéder au composant vue de la messagerie](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/blob/Master/vue-app/src/chatBox/ComponentsMessagerie.vue)
 
  
