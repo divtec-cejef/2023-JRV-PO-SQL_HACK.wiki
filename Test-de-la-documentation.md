@@ -3,4 +3,4 @@
 3. On veut maintenant que l'utilisateur envoie le numéro de téléphone
 4. Modifie les messages pour que ça est du sens et ajoute des tests si nécessaire <br>
 [Accéder à la documentation de la messagerie](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/wiki/Messagerie)
-[Accéder à la documentation de la messagerie](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/wiki/)
+[Accéder à la documentation de la mise en place de l'environnement](https://github.com/divtec-cejef/2023-JRV-PO-SQL_HACK/wiki/Documentation-technique#2-mise-en-place-de-lenvironnement-de-d%C3%A9veloppement)
