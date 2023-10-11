@@ -169,7 +169,7 @@ function VerifEtapeEnCours(newMessageText) {
 }
 ```
 
-3.2 La fonction `sendMessage()` permet d'envoyer d'insérer le message saisie dans la zone de message du téléphone
+3.2 La fonction `sendMessage()` permet d'insérer le message saisie dans la zone de message du téléphone
 ``` JavaScript
 /**
  * Envoie le message et l'ajoute dans l'écran de message
