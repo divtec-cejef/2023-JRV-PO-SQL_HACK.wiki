@@ -28,9 +28,10 @@
 
 # 2 Mise en place de l'environnement de développement
 1. Cloner le projet Github en local dans Webstorm --> Git>Clone>"le nom du repository".
-2. Se placer dans l'application Vue --> "cd vue-app".
-3. Installer le package Vite --> "npm install vite".
-4. Lancer l'application en local --> "npm run dev".
+2. Aller dans le terminal du projet Webstorm
+3. Se placer dans l'application Vue --> "cd vue-app".
+4. Installer le package Vite --> "npm install vite".
+5. Lancer l'application en local --> "npm run dev".
 
 # 3 Déploiement en ligne
 1. Dans Webstorm, faire une connexion à son serveur ftp en allant dans Tools>Deployment>configuration.
